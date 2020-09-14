@@ -4,11 +4,11 @@ This is a web application for voice-to-text user experiments. First, users answe
 Clone the project in the web folder. Then, you access it with: http://localhost/vocalExperiment/load.php
 
 ### Questions and content
-There are two text files in the **content** directory which you can use to run the project with your custom inputs. The text files are **_Input_** and **_questions_**. There are some samples in these two files. You can replace them with your custom inputs.  
+There are two text files in the **content** directory which you can use to run the project with your custom inputs. The text files are **_Inputs_** and **_questions_**. There are some samples in these two files. You can replace them with your custom inputs.  
 
-* **Input** file contains background questions for your participants. Each line will be one question in the application. The structure for each line is: Question|Answer1|Answer2|Answer3|.... 
+* **questions** file contains background questions for your participants. Each line will be one question in the application. The structure for each line is: Question|Answer1|Answer2|Answer3|.... 
 
-* **questions** file contains the vocal input which participants supposed to speak out. Each line will be one vocal input in the application. 
+* **Inputs** file contains the vocal input which participants supposed to speak out. Each line will be one vocal input in the application. 
 
 ### Result
 the result will be stored in a CSV file in **result** directory. Sample of the result:
