@@ -1,0 +1,1 @@
+This is a web application for voice-to-text user experiments. First, users answer some questions, and then, they speak out the input which is provided by the experimenter.
